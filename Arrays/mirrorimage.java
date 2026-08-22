@@ -1,5 +1,24 @@
 package Arrays;
 
+//leetcode problem 88 
+// class Solution {
+//     public void rotate(int[][] matrix) {
+
+//         int[][] result = new int[matrix.length][matrix[0].length];
+
+//         for(int row = 0; row < matrix.length; row++){
+//             for(int i = matrix[row].length - 1; i >= 0; i--){
+//                 result[row][matrix[row].length - 1 - i] = matrix[i][row];
+//             }
+//         }
+
+//         for(int i = 0; i < matrix.length; i++){
+//             for(int j = 0; j < matrix[i].length; j++){
+//                 matrix[i][j] = result[i][j];
+//             }
+//         }
+//     }
+// }
 public class mirrorimage {
     public static void main(String[] args) {
         int[][] arr = {
@@ -26,3 +45,5 @@ public class mirrorimage {
     }
 
 }
+
+
