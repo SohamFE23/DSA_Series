@@ -1,15 +1,15 @@
 public class si {
-    public static void main(String args[]){
-        int arr[]={1,2,3,1,3,1,3,1,4,2};
-        int hashTab[]=new int[10];
+    public static void main(String[] args) {
+        int arr[]={1,3,5,6,7,6};
+        int l=arr.length;
+        System.out.println(arr.length);
+        int []nums=new int[l];
 
-        //Creating hashTable array and count the number of elements
-        for(in
-             nums:arr){
-            hashTab[nums]++;
-            nums++;
+        for(int i=0;i<l;i++){
+            nums[i]=arr[l-1-i];
         }
-        System.out.println(nums);
-        
+        for(int num : nums){
+            System.out.print(num + " ");
+        }
     }
 }
